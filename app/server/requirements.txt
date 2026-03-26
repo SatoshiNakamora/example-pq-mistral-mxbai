@@ -92,7 +92,7 @@ pyyaml==6.0.1
     # via uvicorn
 regex==2024.4.16
     # via tiktoken
-requests==2.31.0
+requests==2.33.0
     # via tiktoken
 rich==13.7.1
     # via typer
